@@ -42008,5 +42008,940 @@
         "significant_gap_change": false
       }
     }
+  },
+  {
+    "generated_at": "2026-12-01T22:18:01+00:00",
+    "values": {
+      "home": {
+        "price": 70500,
+        "gap": 0,
+        "representative_count": 5,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "pangyo5": {
+        "price": 189500,
+        "gap": 119000,
+        "representative_count": 5,
+        "representative_months": 8,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "pangyo3": {
+        "price": 178750,
+        "gap": 108250,
+        "representative_count": 4,
+        "representative_months": 12,
+        "confidence": "LOW",
+        "gap_confidence": "LOW",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "pangyo9": {
+        "price": 184750,
+        "gap": 114250,
+        "representative_count": 6,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gwanggyo-central": {
+        "price": 168000,
+        "gap": 97500,
+        "representative_count": 10,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gwanggyo-nature": {
+        "price": 209500,
+        "gap": 139000,
+        "representative_count": 18,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "sujie편한": {
+        "price": 171000,
+        "gap": 100500,
+        "representative_count": 21,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "seongbok-lotte": {
+        "price": 185000,
+        "gap": 114500,
+        "representative_count": 21,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "jinsan5": {
+        "price": 147000,
+        "gap": 76500,
+        "representative_count": 7,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "seongbok-hyundai": {
+        "price": 107500,
+        "gap": 37000,
+        "representative_count": 10,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "bundang-sangrok": {
+        "price": 238000,
+        "gap": 167500,
+        "representative_count": 5,
+        "representative_months": 10,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "bundang-yangji": {
+        "price": 239000,
+        "gap": 168500,
+        "representative_count": 5,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "imae-beautiful": {
+        "price": 183000,
+        "gap": 112500,
+        "representative_count": 3,
+        "representative_months": 12,
+        "confidence": "LOW",
+        "gap_confidence": "LOW",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "gwacheon-raemian": {
+        "price": 220000,
+        "gap": 149500,
+        "representative_count": 5,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dongtan2-ban-do": {
+        "price": 148500,
+        "gap": 78000,
+        "representative_count": 14,
+        "representative_months": 7,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dongtan2-geo": {
+        "price": 147000,
+        "gap": 76500,
+        "representative_count": 7,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "dt1-ssangyong": {
+        "price": 97800,
+        "gap": 27300,
+        "representative_count": 5,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "dt1-world": {
+        "price": 115500,
+        "gap": 45000,
+        "representative_count": 6,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "dt2-shinan1": {
+        "price": 93000,
+        "gap": 22500,
+        "representative_count": 5,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "dt2-shinan2": {
+        "price": 95500,
+        "gap": 25000,
+        "representative_count": 6,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt2-central-prugio": {
+        "price": 123500,
+        "gap": 53000,
+        "representative_count": 5,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt2-yemiji": {
+        "price": 117000,
+        "gap": 46500,
+        "representative_count": 9,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt2-bando1": {
+        "price": 135000,
+        "gap": 64500,
+        "representative_count": 10,
+        "representative_months": 7,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt2-woomam": {
+        "price": 173000,
+        "gap": 102500,
+        "representative_count": 5,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt2-thesharp": {
+        "price": 160000,
+        "gap": 89500,
+        "representative_count": 5,
+        "representative_months": 8,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt2-hanwha": {
+        "price": 181750,
+        "gap": 111250,
+        "representative_count": 6,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt2-thesharp2": {
+        "price": 99250,
+        "gap": 28750,
+        "representative_count": 5,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "NEW_TRANSACTION",
+        "significant_gap_change": false
+      },
+      "suji-jinsan-prugio": {
+        "price": 121000,
+        "gap": 50500,
+        "representative_count": 10,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "suji-kumho": {
+        "price": 110000,
+        "gap": 39500,
+        "representative_count": 7,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "suji-prime": {
+        "price": null,
+        "gap": null,
+        "representative_count": 0,
+        "representative_months": 12,
+        "confidence": "NONE",
+        "gap_confidence": "NONE",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "suji-eastpark": {
+        "price": 148995,
+        "gap": 78495,
+        "representative_count": 6,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "suji-dongcheon-xi": {
+        "price": 125000,
+        "gap": 54500,
+        "representative_count": 8,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "suji-eastfore": {
+        "price": 127900,
+        "gap": 57400,
+        "representative_count": 8,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "suji-forest": {
+        "price": 99800,
+        "gap": 29300,
+        "representative_count": 5,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "suji-mountain-xi": {
+        "price": 83000,
+        "gap": 12500,
+        "representative_count": 5,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "suji-mountain-hill": {
+        "price": 94500,
+        "gap": 24000,
+        "representative_count": 5,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gg-class": {
+        "price": 165000,
+        "gap": 94500,
+        "representative_count": 9,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "NEW_TRANSACTION",
+        "significant_gap_change": true
+      },
+      "gg-hoban": {
+        "price": 103900,
+        "gap": 33400,
+        "representative_count": 8,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gg-lake-hanyang": {
+        "price": 104500,
+        "gap": 34000,
+        "representative_count": 9,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gg-jungheung": {
+        "price": 197500,
+        "gap": 127000,
+        "representative_count": 14,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "pangyo-sanun13": {
+        "price": 167250,
+        "gap": 96750,
+        "representative_count": 6,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "bundang-samsung-hanshin": {
+        "price": 234500,
+        "gap": 164000,
+        "representative_count": 14,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "bundang-woosung": {
+        "price": 200000,
+        "gap": 129500,
+        "representative_count": 7,
+        "representative_months": 8,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "NEW_TRANSACTION",
+        "significant_gap_change": false
+      },
+      "mp-hill": {
+        "price": 140000,
+        "gap": 69500,
+        "representative_count": 19,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "mp-castle1": {
+        "price": 131350,
+        "gap": 60850,
+        "representative_count": 10,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "mp-castle2": {
+        "price": 122000,
+        "gap": 51500,
+        "representative_count": 6,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "mp-lotte1": {
+        "price": 98000,
+        "gap": 27500,
+        "representative_count": 9,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "mp-lotte2": {
+        "price": 103000,
+        "gap": 32500,
+        "representative_count": 9,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "mp-sk": {
+        "price": 112450,
+        "gap": 41950,
+        "representative_count": 8,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "mp-dsxi": {
+        "price": 68000,
+        "gap": -2500,
+        "representative_count": 20,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "gh-central": {
+        "price": 107100,
+        "gap": 36600,
+        "representative_count": 20,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "gh-sharp": {
+        "price": 109250,
+        "gap": 38750,
+        "representative_count": 6,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "gh-hill": {
+        "price": 123750,
+        "gap": 53250,
+        "representative_count": 12,
+        "representative_months": 7,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "gs-raemian": {
+        "price": 128000,
+        "gap": 57500,
+        "representative_count": 7,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gs-lg": {
+        "price": 122000,
+        "gap": 51500,
+        "representative_count": 5,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gs-rose": {
+        "price": 86250,
+        "gap": 15750,
+        "representative_count": 8,
+        "representative_months": 7,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "juk-hill": {
+        "price": 90000,
+        "gap": 19500,
+        "representative_count": 28,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "juk-ipark": {
+        "price": 120000,
+        "gap": 49500,
+        "representative_count": 13,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "juk-dongwon": {
+        "price": 129800,
+        "gap": 59300,
+        "representative_count": 7,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "juk-sol": {
+        "price": 92200,
+        "gap": 21700,
+        "representative_count": 5,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "db-desian": {
+        "price": 52000,
+        "gap": -18500,
+        "representative_count": 9,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "db-seohae": {
+        "price": 52800,
+        "gap": -17700,
+        "representative_count": 5,
+        "representative_months": 12,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "db-lotte": {
+        "price": 67500,
+        "gap": -3000,
+        "representative_count": 7,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "uw-elcentro": {
+        "price": 161000,
+        "gap": 90500,
+        "representative_count": 9,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "uw-xi1": {
+        "price": 129500,
+        "gap": 59000,
+        "representative_count": 10,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "uw-baegun": {
+        "price": 86000,
+        "gap": 15500,
+        "representative_count": 17,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "uw-ever": {
+        "price": 105000,
+        "gap": 34500,
+        "representative_count": 7,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "pc-central": {
+        "price": 149500,
+        "gap": 79000,
+        "representative_count": 17,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "pc-ipark": {
+        "price": 138500,
+        "gap": 68000,
+        "representative_count": 14,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "pc-gwiin": {
+        "price": 147000,
+        "gap": 76500,
+        "representative_count": 9,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt-lakefam": {
+        "price": 92700,
+        "gap": 22200,
+        "representative_count": 6,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "dt-lakepalace": {
+        "price": 129000,
+        "gap": 58500,
+        "representative_count": 5,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "dt-centralxi": {
+        "price": 141000,
+        "gap": 70500,
+        "representative_count": 6,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt-dongwon3": {
+        "price": 112500,
+        "gap": 42000,
+        "representative_count": 5,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "dt-lin": {
+        "price": 140000,
+        "gap": 69500,
+        "representative_count": 5,
+        "representative_months": 8,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gg-kyungnam": {
+        "price": 156000,
+        "gap": 85500,
+        "representative_count": 8,
+        "representative_months": 6,
+        "confidence": "HIGH",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "bd-sangrok-imkwang": {
+        "price": 192000,
+        "gap": 121500,
+        "representative_count": 5,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "bd-yangji-cheonggu": {
+        "price": 224250,
+        "gap": 153750,
+        "representative_count": 6,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "bd-yangji-hanyang": {
+        "price": 221000,
+        "gap": 150500,
+        "representative_count": 3,
+        "representative_months": 12,
+        "confidence": "LOW",
+        "gap_confidence": "LOW",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "bd-imae-hanshin": {
+        "price": 198600,
+        "gap": 128100,
+        "representative_count": 2,
+        "representative_months": 12,
+        "confidence": "VERY_LOW",
+        "gap_confidence": "VERY_LOW",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "bd-imae-cheonggu": {
+        "price": 210500,
+        "gap": 140000,
+        "representative_count": 4,
+        "representative_months": 12,
+        "confidence": "LOW",
+        "gap_confidence": "LOW",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "bd-imae-jinheung": {
+        "price": 192500,
+        "gap": 122000,
+        "representative_count": 5,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "seongnam-haneul1": {
+        "price": 148250,
+        "gap": 77750,
+        "representative_count": 6,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "seongnam-haneul3": {
+        "price": 152000,
+        "gap": 81500,
+        "representative_count": 3,
+        "representative_months": 12,
+        "confidence": "LOW",
+        "gap_confidence": "LOW",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "seongnam-forestia": {
+        "price": 161500,
+        "gap": 91000,
+        "representative_count": 5,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "seongnam-xi-prugio": {
+        "price": 139000,
+        "gap": 68500,
+        "representative_count": 5,
+        "representative_months": 8,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "seongnam-geumbit1": {
+        "price": 140500,
+        "gap": 70000,
+        "representative_count": 5,
+        "representative_months": 11,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gc-summit": {
+        "price": 273000,
+        "gap": 202500,
+        "representative_count": 5,
+        "representative_months": 7,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "gc-xi": {
+        "price": 255000,
+        "gap": 184500,
+        "representative_count": 5,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "pangyo-baek2": {
+        "price": 245000,
+        "gap": 174500,
+        "representative_count": 5,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "pangyo-bot8": {
+        "price": null,
+        "gap": null,
+        "representative_count": 0,
+        "representative_months": 12,
+        "confidence": "NONE",
+        "gap_confidence": "NONE",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      },
+      "pc-raemian-prugio": {
+        "price": 142000,
+        "gap": 71500,
+        "representative_count": 7,
+        "representative_months": 6,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "WINDOW_SHIFT",
+        "significant_gap_change": false
+      },
+      "dt-lotte-castle": {
+        "price": 196000,
+        "gap": 125500,
+        "representative_count": 8,
+        "representative_months": 9,
+        "confidence": "MEDIUM",
+        "gap_confidence": "MEDIUM",
+        "price_change_reason": "UNCHANGED",
+        "significant_gap_change": false
+      }
+    }
   }
 ]
