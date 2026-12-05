@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:18:05+00:00",
+  "generated_at": "2026-12-05T22:18:02+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -4170,8 +4170,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 114500,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -4344,7 +4344,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -17019,7 +17019,7 @@
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
-      "confidence": "HIGH",
+      "confidence": "MEDIUM",
       "representative_signature": "c8d990dabf8b6bdc",
       "representative_latest": {
         "apt": "더샵동천이스트포레",
