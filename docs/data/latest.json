@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:18:02+00:00",
+  "generated_at": "2026-12-06T22:18:02+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -2297,13 +2297,13 @@
       "region": "광교",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 20,
-      "representative_count": 20,
+      "count": 21,
+      "representative_count": 21,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "420f0ae56cb31194",
+      "representative_signature": "70bde28bcf34635c",
       "representative_latest": {
         "apt": "자연앤힐스테이트",
         "price_manwon": 218000,
@@ -2313,8 +2313,8 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 369,
-      "representative_manwon": 209500,
+      "history_count": 370,
+      "representative_manwon": 210000,
       "latest": {
         "apt": "자연앤힐스테이트",
         "price_manwon": 218000,
@@ -2607,8 +2607,8 @@
         },
         {
           "month": "2026-11",
-          "price_manwon": 210000,
-          "count": 3
+          "price_manwon": 212000,
+          "count": 4
         },
         {
           "month": "2026-12",
@@ -2632,6 +2632,15 @@
           "area": 84.5,
           "date": "2026-11-27",
           "floor": 13,
+          "direct": false,
+          "cancelled": false
+        },
+        {
+          "apt": "자연앤힐스테이트",
+          "price_manwon": 216500,
+          "area": 84.55,
+          "date": "2026-11-09",
+          "floor": 33,
           "direct": false,
           "cancelled": false
         },
@@ -2787,20 +2796,11 @@
           "floor": 23,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "자연앤힐스테이트",
-          "price_manwon": 188000,
-          "area": 84.41,
-          "date": "2026-07-04",
-          "floor": 4,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 139000,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 500,
+      "gap_manwon": 139500,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -2972,7 +2972,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 500,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -3669,13 +3669,13 @@
       "region": "수지",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 21,
-      "representative_count": 21,
+      "count": 22,
+      "representative_count": 22,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "e7d25280b8678e3b",
+      "representative_signature": "b9a3dcdbf5350572",
       "representative_latest": {
         "apt": "성복역롯데캐슬골드타운",
         "price_manwon": 186000,
@@ -3685,8 +3685,8 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 475,
-      "representative_manwon": 185000,
+      "history_count": 476,
+      "representative_manwon": 185250,
       "latest": {
         "apt": "성복역롯데캐슬골드타운",
         "price_manwon": 186000,
@@ -3984,8 +3984,8 @@
         },
         {
           "month": "2026-11",
-          "price_manwon": 188500,
-          "count": 4
+          "price_manwon": 188000,
+          "count": 5
         }
       ],
       "transactions": [
@@ -4022,6 +4022,15 @@
           "area": 84.9979,
           "date": "2026-11-11",
           "floor": 23,
+          "direct": false,
+          "cancelled": false
+        },
+        {
+          "apt": "성복역롯데캐슬골드타운",
+          "price_manwon": 187000,
+          "area": 84.9126,
+          "date": "2026-11-07",
+          "floor": 34,
           "direct": false,
           "cancelled": false
         },
@@ -4159,20 +4168,11 @@
           "floor": 10,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "성복역롯데캐슬골드타운",
-          "price_manwon": 187000,
-          "area": 84.9126,
-          "date": "2026-07-26",
-          "floor": 12,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 114500,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 250,
+      "gap_manwon": 114750,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -4344,7 +4344,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 250,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -17600,30 +17600,30 @@
       "watch_note": "동천동 가격차 대안·역 접근 확인",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 5,
-      "representative_count": 5,
+      "count": 6,
+      "representative_count": 6,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "MEDIUM",
-      "representative_signature": "5c00ca043d66e232",
+      "representative_signature": "684e0034394a99a0",
       "representative_latest": {
         "apt": "더샵동천포레스트",
-        "price_manwon": 100000,
+        "price_manwon": 104000,
         "area": 84.8668,
-        "date": "2026-11-11",
-        "floor": 6,
+        "date": "2026-12-05",
+        "floor": 17,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 80,
-      "representative_manwon": 99800,
+      "history_count": 81,
+      "representative_manwon": 99900,
       "latest": {
         "apt": "더샵동천포레스트",
-        "price_manwon": 100000,
+        "price_manwon": 104000,
         "area": 84.8668,
-        "date": "2026-11-11",
-        "floor": 6,
+        "date": "2026-12-05",
+        "floor": 17,
         "direct": false,
         "cancelled": false
       },
@@ -17802,9 +17802,23 @@
           "month": "2026-11",
           "price_manwon": 100500,
           "count": 2
+        },
+        {
+          "month": "2026-12",
+          "price_manwon": 104000,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "더샵동천포레스트",
+          "price_manwon": 104000,
+          "area": 84.8668,
+          "date": "2026-12-05",
+          "floor": 17,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "더샵동천포레스트",
           "price_manwon": 100000,
@@ -17975,20 +17989,11 @@
           "floor": 16,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "더샵동천포레스트",
-          "price_manwon": 84500,
-          "area": 84.8668,
-          "date": "2025-12-09",
-          "floor": 14,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 29300,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 100,
+      "gap_manwon": 29400,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -18124,7 +18129,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 100,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
