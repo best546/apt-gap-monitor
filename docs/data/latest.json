@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:18:06+00:00",
+  "generated_at": "2026-12-10T22:18:07+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -2297,13 +2297,13 @@
       "region": "광교",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 21,
-      "representative_count": 21,
+      "count": 22,
+      "representative_count": 22,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "70bde28bcf34635c",
+      "representative_signature": "a52d7c012c9f4fb5",
       "representative_latest": {
         "apt": "자연앤힐스테이트",
         "price_manwon": 218000,
@@ -2313,8 +2313,8 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 370,
-      "representative_manwon": 210000,
+      "history_count": 371,
+      "representative_manwon": 209500,
       "latest": {
         "apt": "자연앤힐스테이트",
         "price_manwon": 218000,
@@ -2607,8 +2607,8 @@
         },
         {
           "month": "2026-11",
-          "price_manwon": 212000,
-          "count": 4
+          "price_manwon": 210000,
+          "count": 5
         },
         {
           "month": "2026-12",
@@ -2632,6 +2632,15 @@
           "area": 84.5,
           "date": "2026-11-27",
           "floor": 13,
+          "direct": false,
+          "cancelled": false
+        },
+        {
+          "apt": "자연앤힐스테이트",
+          "price_manwon": 209000,
+          "area": 84.59,
+          "date": "2026-11-14",
+          "floor": 15,
           "direct": false,
           "cancelled": false
         },
@@ -2787,20 +2796,11 @@
           "floor": 29,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "자연앤힐스테이트",
-          "price_manwon": 210000,
-          "area": 84.39,
-          "date": "2026-07-11",
-          "floor": 23,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 139500,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": -500,
+      "gap_manwon": 139000,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -2972,7 +2972,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": -500,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -8807,14 +8807,14 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 140,
+      "history_count": 141,
       "representative_manwon": 97800,
       "latest": {
         "apt": "솔빛마을쌍용예가",
-        "price_manwon": 108000,
-        "area": 84.991,
-        "date": "2026-11-10",
-        "floor": 13,
+        "price_manwon": 95000,
+        "area": 84.9794,
+        "date": "2026-12-09",
+        "floor": 2,
         "direct": false,
         "cancelled": false
       },
@@ -9058,6 +9058,15 @@
       "transactions": [
         {
           "apt": "솔빛마을쌍용예가",
+          "price_manwon": 95000,
+          "area": 84.9794,
+          "date": "2026-12-09",
+          "floor": 2,
+          "direct": false,
+          "cancelled": false
+        },
+        {
+          "apt": "솔빛마을쌍용예가",
           "price_manwon": 108000,
           "area": 84.991,
           "date": "2026-11-10",
@@ -9224,15 +9233,6 @@
           "area": 84.9794,
           "date": "2026-05-08",
           "floor": 6,
-          "direct": false,
-          "cancelled": false
-        },
-        {
-          "apt": "솔빛마을쌍용예가",
-          "price_manwon": 77400,
-          "area": 84.9794,
-          "date": "2026-05-08",
-          "floor": 7,
           "direct": false,
           "cancelled": false
         }
@@ -10744,8 +10744,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 6500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 31500,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -10798,9 +10798,9 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": 6500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
-      "significant_gap_change": true
+      "significant_gap_change": false
     },
     {
       "aliases": [
@@ -18871,8 +18871,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 24500,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -18925,7 +18925,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -25169,14 +25169,14 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 65,
+      "history_count": 66,
       "representative_manwon": 103000,
       "latest": {
         "apt": "영통롯데캐슬엘클래스2단지",
-        "price_manwon": 104000,
-        "area": 84.9835,
-        "date": "2026-11-30",
-        "floor": 7,
+        "price_manwon": 94500,
+        "area": 84.9882,
+        "date": "2026-12-05",
+        "floor": 1,
         "direct": false,
         "cancelled": false
       },
@@ -25298,6 +25298,15 @@
         }
       ],
       "transactions": [
+        {
+          "apt": "영통롯데캐슬엘클래스2단지",
+          "price_manwon": 94500,
+          "area": 84.9882,
+          "date": "2026-12-05",
+          "floor": 1,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "영통롯데캐슬엘클래스2단지",
           "price_manwon": 104000,
@@ -25466,15 +25475,6 @@
           "area": 84.9882,
           "date": "2026-05-11",
           "floor": 15,
-          "direct": false,
-          "cancelled": false
-        },
-        {
-          "apt": "영통롯데캐슬엘클래스2단지",
-          "price_manwon": 82500,
-          "area": 84.9882,
-          "date": "2026-05-08",
-          "floor": 13,
           "direct": false,
           "cancelled": false
         }
@@ -29704,30 +29704,30 @@
       "watch_note": "구성 생활권 가격차 대안",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 8,
-      "representative_count": 8,
+      "count": 9,
+      "representative_count": 9,
       "representative_months": 7,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "2ac8a3ad7a24ecfe",
+      "representative_signature": "54dbee747501121f",
       "representative_latest": {
         "apt": "장미마을삼성래미안2",
-        "price_manwon": 91900,
+        "price_manwon": 89000,
         "area": 84.98,
-        "date": "2026-10-30",
-        "floor": 12,
+        "date": "2026-11-26",
+        "floor": 11,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 100,
-      "representative_manwon": 86250,
+      "history_count": 101,
+      "representative_manwon": 86500,
       "latest": {
         "apt": "장미마을삼성래미안2",
-        "price_manwon": 82000,
+        "price_manwon": 89000,
         "area": 84.98,
-        "date": "2026-10-31",
-        "floor": 1,
+        "date": "2026-11-26",
+        "floor": 11,
         "direct": false,
         "cancelled": false
       },
@@ -29911,9 +29911,23 @@
           "month": "2026-10",
           "price_manwon": 91900,
           "count": 1
+        },
+        {
+          "month": "2026-11",
+          "price_manwon": 89000,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "장미마을삼성래미안2",
+          "price_manwon": 89000,
+          "area": 84.98,
+          "date": "2026-11-26",
+          "floor": 11,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "장미마을삼성래미안2",
           "price_manwon": 82000,
@@ -30084,20 +30098,11 @@
           "floor": 16,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "장미마을삼성래미안2",
-          "price_manwon": 79500,
-          "area": 84.98,
-          "date": "2026-02-09",
-          "floor": 6,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 15750,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 250,
+      "gap_manwon": 16000,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -30227,7 +30232,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 250,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -33402,8 +33407,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 2700,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": -15000,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -33492,7 +33497,7 @@
           "home_price_manwon": 65000
         }
       ],
-      "gap_change_manwon": 2700,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -34751,29 +34756,29 @@
       "watch_note": "내손 생활권·1단지 개별 수집",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 10,
-      "representative_count": 10,
+      "count": 11,
+      "representative_count": 11,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "3122958f205c43cb",
+      "representative_signature": "74e8d38ebec87013",
       "representative_latest": {
         "apt": "인덕원 센트럴 자이 1단지",
-        "price_manwon": 133000,
+        "price_manwon": 140000,
         "area": 84.982,
-        "date": "2026-11-07",
+        "date": "2026-11-13",
         "floor": 17,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 121,
-      "representative_manwon": 129500,
+      "history_count": 122,
+      "representative_manwon": 132000,
       "latest": {
         "apt": "인덕원 센트럴 자이 1단지",
-        "price_manwon": 133000,
+        "price_manwon": 140000,
         "area": 84.982,
-        "date": "2026-11-07",
+        "date": "2026-11-13",
         "floor": 17,
         "direct": false,
         "cancelled": false
@@ -34981,11 +34986,20 @@
         },
         {
           "month": "2026-11",
-          "price_manwon": 134000,
-          "count": 2
+          "price_manwon": 135000,
+          "count": 3
         }
       ],
       "transactions": [
+        {
+          "apt": "인덕원 센트럴 자이 1단지",
+          "price_manwon": 140000,
+          "area": 84.982,
+          "date": "2026-11-13",
+          "floor": 17,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "인덕원 센트럴 자이 1단지",
           "price_manwon": 133000,
@@ -35156,20 +35170,11 @@
           "floor": 4,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "인덕원 센트럴 자이 1단지",
-          "price_manwon": 118500,
-          "area": 84.982,
-          "date": "2026-05-29",
-          "floor": 12,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 59000,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 2500,
+      "gap_manwon": 61500,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -35305,7 +35310,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 2500,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
