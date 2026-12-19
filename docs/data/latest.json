@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:18:21+00:00",
+  "generated_at": "2026-12-19T22:18:20+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -14578,8 +14578,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 375,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 29125,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -14716,7 +14716,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 375,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -16320,8 +16320,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 995,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 79490,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -16476,7 +16476,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 995,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -21071,8 +21071,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 1500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 128500,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -21221,7 +21221,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 1500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -30789,8 +30789,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 250,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 19750,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -30957,7 +30957,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 250,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
