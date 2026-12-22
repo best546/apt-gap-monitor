@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:18:21+00:00",
+  "generated_at": "2026-12-22T22:18:21+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -5412,8 +5412,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 37500,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -5550,7 +5550,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -6481,30 +6481,30 @@
       "watch_note": "분당 생활권 상위 비교·개별 단지로 분리",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 3,
-      "representative_count": 3,
+      "count": 4,
+      "representative_count": 4,
       "representative_months": 12,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "LOW",
-      "representative_signature": "e7214ec78d0db32c",
+      "representative_signature": "3e80e53e357a1b06",
       "representative_latest": {
         "apt": "이매촌(삼성)",
-        "price_manwon": 184900,
+        "price_manwon": 199000,
         "area": 84.94,
-        "date": "2026-05-16",
+        "date": "2026-12-21",
         "floor": 11,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 28,
-      "representative_manwon": 183000,
+      "history_count": 29,
+      "representative_manwon": 183950,
       "latest": {
         "apt": "이매촌(삼성)",
-        "price_manwon": 177000,
+        "price_manwon": 199000,
         "area": 84.94,
-        "date": "2026-08-17",
-        "floor": 1,
+        "date": "2026-12-21",
+        "floor": 11,
         "direct": false,
         "cancelled": false
       },
@@ -6583,9 +6583,23 @@
           "month": "2026-05",
           "price_manwon": 184900,
           "count": 1
+        },
+        {
+          "month": "2026-12",
+          "price_manwon": 199000,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "이매촌(삼성)",
+          "price_manwon": 199000,
+          "area": 84.94,
+          "date": "2026-12-21",
+          "floor": 11,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "이매촌(삼성)",
           "price_manwon": 177000,
@@ -6756,20 +6770,11 @@
           "floor": 9,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "이매촌(삼성)",
-          "price_manwon": 125500,
-          "area": 84.94,
-          "date": "2024-02-02",
-          "floor": 10,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 112500,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 950,
+      "gap_manwon": 113450,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -6845,7 +6850,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 950,
       "gap_confidence": "LOW",
       "significant_gap_change": false
     },
@@ -8151,30 +8156,30 @@
       "match_mode": "exact",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 9,
-      "representative_count": 9,
+      "count": 10,
+      "representative_count": 10,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "cb8c1771f6ac7a6f",
+      "representative_signature": "89917ce8cd5a34c1",
       "representative_latest": {
         "apt": "동탄역시범호반써밋",
-        "price_manwon": 150000,
-        "area": 84.9537,
-        "date": "2026-12-02",
-        "floor": 16,
+        "price_manwon": 147000,
+        "area": 84.9698,
+        "date": "2026-12-20",
+        "floor": 10,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 260,
+      "history_count": 261,
       "representative_manwon": 147000,
       "latest": {
         "apt": "동탄역시범호반써밋",
-        "price_manwon": 150000,
-        "area": 84.9537,
-        "date": "2026-12-02",
-        "floor": 16,
+        "price_manwon": 147000,
+        "area": 84.9698,
+        "date": "2026-12-20",
+        "floor": 10,
         "direct": false,
         "cancelled": false
       },
@@ -8426,11 +8431,20 @@
         },
         {
           "month": "2026-12",
-          "price_manwon": 150000,
-          "count": 1
+          "price_manwon": 148500,
+          "count": 2
         }
       ],
       "transactions": [
+        {
+          "apt": "동탄역시범호반써밋",
+          "price_manwon": 147000,
+          "area": 84.9698,
+          "date": "2026-12-20",
+          "floor": 10,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "동탄역시범호반써밋",
           "price_manwon": 150000,
@@ -8599,15 +8613,6 @@
           "area": 84.9537,
           "date": "2026-05-30",
           "floor": 1,
-          "direct": false,
-          "cancelled": false
-        },
-        {
-          "apt": "동탄역시범호반써밋",
-          "price_manwon": 118000,
-          "area": 84.9909,
-          "date": "2026-05-26",
-          "floor": 14,
           "direct": false,
           "cancelled": false
         }
@@ -9804,8 +9809,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 45500,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -9930,7 +9935,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -13570,30 +13575,30 @@
       "watch_note": "동탄역 시범단지 상위 비교",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 6,
-      "representative_count": 6,
+      "count": 7,
+      "representative_count": 7,
       "representative_months": 7,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "MEDIUM",
-      "representative_signature": "5bc8400d7b012ef3",
+      "representative_signature": "2a22f3ebb86b61f3",
       "representative_latest": {
         "apt": "동탄역 시범한화 꿈에그린 프레스티지",
-        "price_manwon": 179500,
+        "price_manwon": 178500,
         "area": 84.89,
-        "date": "2026-11-20",
-        "floor": 19,
+        "date": "2026-12-18",
+        "floor": 29,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 187,
-      "representative_manwon": 181750,
+      "history_count": 188,
+      "representative_manwon": 179500,
       "latest": {
         "apt": "동탄역 시범한화 꿈에그린 프레스티지",
-        "price_manwon": 179500,
+        "price_manwon": 178500,
         "area": 84.89,
-        "date": "2026-11-20",
-        "floor": 19,
+        "date": "2026-12-18",
+        "floor": 29,
         "direct": false,
         "cancelled": false
       },
@@ -13817,9 +13822,23 @@
           "month": "2026-11",
           "price_manwon": 184000,
           "count": 3
+        },
+        {
+          "month": "2026-12",
+          "price_manwon": 178500,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "동탄역 시범한화 꿈에그린 프레스티지",
+          "price_manwon": 178500,
+          "area": 84.89,
+          "date": "2026-12-18",
+          "floor": 29,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "동탄역 시범한화 꿈에그린 프레스티지",
           "price_manwon": 179500,
@@ -13990,20 +14009,11 @@
           "floor": 10,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "동탄역 시범한화 꿈에그린 프레스티지",
-          "price_manwon": 145500,
-          "area": 84.51,
-          "date": "2026-04-07",
-          "floor": 16,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 111250,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": -2250,
+      "gap_manwon": 109000,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -14157,7 +14167,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": -2250,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -18981,30 +18991,30 @@
       "watch_note": "상현역 생활권 상위 비교",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 11,
-      "representative_count": 11,
+      "count": 12,
+      "representative_count": 12,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "ca08895610d75aa1",
+      "representative_signature": "f92d738ab3d40456",
       "representative_latest": {
         "apt": "광교자이더클래스",
-        "price_manwon": 175000,
+        "price_manwon": 183000,
         "area": 84.938,
-        "date": "2026-12-07",
-        "floor": 10,
+        "date": "2026-12-19",
+        "floor": 8,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 124,
+      "history_count": 125,
       "representative_manwon": 168500,
       "latest": {
         "apt": "광교자이더클래스",
-        "price_manwon": 175000,
+        "price_manwon": 183000,
         "area": 84.938,
-        "date": "2026-12-07",
-        "floor": 10,
+        "date": "2026-12-19",
+        "floor": 8,
         "direct": false,
         "cancelled": false
       },
@@ -19221,11 +19231,20 @@
         },
         {
           "month": "2026-12",
-          "price_manwon": 175000,
-          "count": 1
+          "price_manwon": 179000,
+          "count": 2
         }
       ],
       "transactions": [
+        {
+          "apt": "광교자이더클래스",
+          "price_manwon": 183000,
+          "area": 84.938,
+          "date": "2026-12-19",
+          "floor": 8,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "광교자이더클래스",
           "price_manwon": 175000,
@@ -19394,15 +19413,6 @@
           "area": 84.988,
           "date": "2026-06-09",
           "floor": 25,
-          "direct": false,
-          "cancelled": false
-        },
-        {
-          "apt": "광교자이더클래스",
-          "price_manwon": 136000,
-          "area": 84.987,
-          "date": "2026-05-26",
-          "floor": 3,
           "direct": false,
           "cancelled": false
         }
@@ -20040,30 +20050,30 @@
       "watch_note": "호수공원 생활권 대안",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 10,
-      "representative_count": 10,
+      "count": 11,
+      "representative_count": 11,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "10e5bb01bd349f36",
+      "representative_signature": "8d0a6736ebcce6d1",
       "representative_latest": {
         "apt": "광교LAKEPARK한양수자인",
-        "price_manwon": 108800,
+        "price_manwon": 114000,
         "area": 84.7654,
-        "date": "2026-12-10",
-        "floor": 8,
+        "date": "2026-12-16",
+        "floor": 21,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 92,
-      "representative_manwon": 106650,
+      "history_count": 93,
+      "representative_manwon": 108800,
       "latest": {
         "apt": "광교LAKEPARK한양수자인",
-        "price_manwon": 108800,
+        "price_manwon": 114000,
         "area": 84.7654,
-        "date": "2026-12-10",
-        "floor": 8,
+        "date": "2026-12-16",
+        "floor": 21,
         "direct": false,
         "cancelled": false
       },
@@ -20275,11 +20285,20 @@
         },
         {
           "month": "2026-12",
-          "price_manwon": 108800,
-          "count": 1
+          "price_manwon": 111400,
+          "count": 2
         }
       ],
       "transactions": [
+        {
+          "apt": "광교LAKEPARK한양수자인",
+          "price_manwon": 114000,
+          "area": 84.7654,
+          "date": "2026-12-16",
+          "floor": 21,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "광교LAKEPARK한양수자인",
           "price_manwon": 108800,
@@ -20450,20 +20469,11 @@
           "floor": 13,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "광교LAKEPARK한양수자인",
-          "price_manwon": 90000,
-          "area": 84.8201,
-          "date": "2026-01-20",
-          "floor": 32,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 36150,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 2150,
+      "gap_manwon": 38300,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -20599,7 +20609,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 2150,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -20620,30 +20630,30 @@
       "watch_note": "광교 호수권 상위 비교",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 15,
-      "representative_count": 15,
+      "count": 16,
+      "representative_count": 16,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "fdc653c22b785366",
+      "representative_signature": "e33400d7153a9b09",
       "representative_latest": {
         "apt": "광교중흥에스클래스",
-        "price_manwon": 215000,
+        "price_manwon": 222000,
         "area": 84.9388,
-        "date": "2026-12-11",
-        "floor": 33,
+        "date": "2026-12-19",
+        "floor": 40,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 239,
-      "representative_manwon": 199000,
+      "history_count": 240,
+      "representative_manwon": 199500,
       "latest": {
         "apt": "광교중흥에스클래스",
-        "price_manwon": 215000,
+        "price_manwon": 222000,
         "area": 84.9388,
-        "date": "2026-12-11",
-        "floor": 33,
+        "date": "2026-12-19",
+        "floor": 40,
         "direct": false,
         "cancelled": false
       },
@@ -20895,11 +20905,20 @@
         },
         {
           "month": "2026-12",
-          "price_manwon": 215000,
-          "count": 1
+          "price_manwon": 218500,
+          "count": 2
         }
       ],
       "transactions": [
+        {
+          "apt": "광교중흥에스클래스",
+          "price_manwon": 222000,
+          "area": 84.9388,
+          "date": "2026-12-19",
+          "floor": 40,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "광교중흥에스클래스",
           "price_manwon": 215000,
@@ -21070,20 +21089,11 @@
           "floor": 25,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "광교중흥에스클래스",
-          "price_manwon": 173500,
-          "area": 84.9388,
-          "date": "2026-05-27",
-          "floor": 24,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 128500,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 500,
+      "gap_manwon": 129000,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -21231,7 +21241,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 500,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -21799,24 +21809,24 @@
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "b4a7d2a4183a221b",
+      "representative_signature": "12d03eba38a8c88e",
       "representative_latest": {
-        "apt": "시범한신",
-        "price_manwon": 238000,
+        "apt": "시범삼성",
+        "price_manwon": 235000,
         "area": 84.69,
-        "date": "2026-11-21",
-        "floor": 10,
+        "date": "2026-12-11",
+        "floor": 15,
         "direct": false,
         "cancelled": false
       },
       "history_count": 154,
       "representative_manwon": 235000,
       "latest": {
-        "apt": "시범한신",
-        "price_manwon": 238000,
+        "apt": "시범삼성",
+        "price_manwon": 235000,
         "area": 84.69,
-        "date": "2026-11-21",
-        "floor": 10,
+        "date": "2026-12-11",
+        "floor": 15,
         "direct": false,
         "cancelled": false
       },
@@ -22009,15 +22019,29 @@
         {
           "month": "2026-10",
           "price_manwon": 235000,
-          "count": 8
+          "count": 7
         },
         {
           "month": "2026-11",
           "price_manwon": 245500,
           "count": 2
+        },
+        {
+          "month": "2026-12",
+          "price_manwon": 235000,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "시범삼성",
+          "price_manwon": 235000,
+          "area": 84.69,
+          "date": "2026-12-11",
+          "floor": 15,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "시범한신",
           "price_manwon": 238000,
@@ -22087,15 +22111,6 @@
           "area": 84.69,
           "date": "2026-10-30",
           "floor": 1,
-          "direct": false,
-          "cancelled": false
-        },
-        {
-          "apt": "시범한신",
-          "price_manwon": 233000,
-          "area": 84.69,
-          "date": "2026-10-30",
-          "floor": 15,
           "direct": false,
           "cancelled": false
         },
@@ -22809,30 +22824,30 @@
       "watch_note": "망포 생활권 상위 비교",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 21,
-      "representative_count": 21,
+      "count": 22,
+      "representative_count": 22,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "7013f423b7831193",
+      "representative_signature": "75cdf3839bf6457e",
       "representative_latest": {
         "apt": "힐스테이트영통",
-        "price_manwon": 153700,
+        "price_manwon": 153800,
         "area": 84.8897,
-        "date": "2026-12-17",
-        "floor": 19,
+        "date": "2026-12-18",
+        "floor": 5,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 263,
-      "representative_manwon": 140600,
+      "history_count": 264,
+      "representative_manwon": 142300,
       "latest": {
         "apt": "힐스테이트영통",
-        "price_manwon": 153700,
+        "price_manwon": 153800,
         "area": 84.8897,
-        "date": "2026-12-17",
-        "floor": 19,
+        "date": "2026-12-18",
+        "floor": 5,
         "direct": false,
         "cancelled": false
       },
@@ -23109,11 +23124,20 @@
         },
         {
           "month": "2026-12",
-          "price_manwon": 151350,
-          "count": 2
+          "price_manwon": 153700,
+          "count": 3
         }
       ],
       "transactions": [
+        {
+          "apt": "힐스테이트영통",
+          "price_manwon": 153800,
+          "area": 84.8897,
+          "date": "2026-12-18",
+          "floor": 5,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "힐스테이트영통",
           "price_manwon": 153700,
@@ -23284,20 +23308,11 @@
           "floor": 25,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "힐스테이트영통",
-          "price_manwon": 129000,
-          "area": 84.5303,
-          "date": "2026-07-03",
-          "floor": 26,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 70100,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 1700,
+      "gap_manwon": 71800,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -23469,7 +23484,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 1700,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -23962,8 +23977,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 1350,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 62200,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -24118,7 +24133,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 1350,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -28078,8 +28093,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 1250,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 41250,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -28228,7 +28243,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": 1250,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
