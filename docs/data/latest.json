@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:18:21+00:00",
+  "generated_at": "2026-12-23T22:18:25+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -6772,8 +6772,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 950,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 113450,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -6850,7 +6850,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": 950,
+      "gap_change_manwon": 0,
       "gap_confidence": "LOW",
       "significant_gap_change": false
     },
@@ -14011,8 +14011,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": -2250,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 109000,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -14167,7 +14167,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2250,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -20471,8 +20471,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 2150,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 38300,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -20609,7 +20609,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 2150,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -21091,8 +21091,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 129000,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -21241,7 +21241,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -23310,8 +23310,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 1700,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 71800,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -23484,7 +23484,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 1700,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -27663,7 +27663,7 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 179,
+      "history_count": 180,
       "representative_manwon": 111750,
       "latest": {
         "apt": "기흥역더샵",
@@ -27923,6 +27923,15 @@
         },
         {
           "apt": "기흥역더샵",
+          "price_manwon": 107800,
+          "area": 84.981,
+          "date": "2026-12-11",
+          "floor": 2,
+          "direct": false,
+          "cancelled": false
+        },
+        {
+          "apt": "기흥역더샵",
           "price_manwon": 118000,
           "area": 84.981,
           "date": "2026-11-18",
@@ -28080,15 +28089,6 @@
           "area": 84.981,
           "date": "2026-06-06",
           "floor": 40,
-          "direct": false,
-          "cancelled": false
-        },
-        {
-          "apt": "기흥역더샵",
-          "price_manwon": 98000,
-          "area": 84.981,
-          "date": "2026-06-06",
-          "floor": 16,
           "direct": false,
           "cancelled": false
         }
@@ -36498,29 +36498,29 @@
       "watch_note": "평촌 생활권 상위 비교·화성 출퇴근 확인",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 17,
-      "representative_count": 17,
+      "count": 18,
+      "representative_count": 18,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "f16d48eb7d345a45",
+      "representative_signature": "ff66074ab6b3548d",
       "representative_latest": {
         "apt": "평촌더샵센트럴시티",
-        "price_manwon": 144000,
-        "area": 84.9887,
-        "date": "2026-11-22",
+        "price_manwon": 138000,
+        "area": 84.985,
+        "date": "2026-12-08",
         "floor": 8,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 170,
-      "representative_manwon": 149500,
+      "history_count": 171,
+      "representative_manwon": 149250,
       "latest": {
         "apt": "평촌더샵센트럴시티",
-        "price_manwon": 144000,
-        "area": 84.9887,
-        "date": "2026-11-22",
+        "price_manwon": 138000,
+        "area": 84.985,
+        "date": "2026-12-08",
         "floor": 8,
         "direct": false,
         "cancelled": false
@@ -36740,9 +36740,23 @@
           "month": "2026-11",
           "price_manwon": 150250,
           "count": 2
+        },
+        {
+          "month": "2026-12",
+          "price_manwon": 138000,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "평촌더샵센트럴시티",
+          "price_manwon": 138000,
+          "area": 84.985,
+          "date": "2026-12-08",
+          "floor": 8,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "평촌더샵센트럴시티",
           "price_manwon": 144000,
@@ -36913,20 +36927,11 @@
           "floor": 14,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "평촌더샵센트럴시티",
-          "price_manwon": 143800,
-          "area": 84.9887,
-          "date": "2026-06-08",
-          "floor": 27,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 79000,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": -250,
+      "gap_manwon": 78750,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -37074,7 +37079,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": -250,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -40763,7 +40768,7 @@
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
-      "confidence": "HIGH",
+      "confidence": "MEDIUM",
       "representative_signature": "a5319aac6b8eec25",
       "representative_latest": {
         "apt": "광교경남아너스빌",
