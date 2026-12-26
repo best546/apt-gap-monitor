@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:18:25+00:00",
+  "generated_at": "2026-12-26T22:18:24+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -25671,7 +25671,7 @@
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
-      "confidence": "HIGH",
+      "confidence": "MEDIUM",
       "representative_signature": "4bb42cad1b45da3d",
       "representative_latest": {
         "apt": "영통SKVIEW",
