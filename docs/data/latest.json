@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:18:24+00:00",
+  "generated_at": "2026-12-27T22:18:26+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -11897,7 +11897,7 @@
       "representative_months": 7,
       "representative_min_count": 5,
       "representative_max_months": 12,
-      "confidence": "HIGH",
+      "confidence": "MEDIUM",
       "representative_signature": "3bdb8db2143e3a30",
       "representative_latest": {
         "apt": "동탄역시범반도유보라아이비파크1.0",
