@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:18:26+00:00",
+  "generated_at": "2026-12-28T22:18:23+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -2313,7 +2313,7 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 372,
+      "history_count": 373,
       "representative_manwon": 209500,
       "latest": {
         "apt": "자연앤힐스테이트",
@@ -2457,8 +2457,8 @@
         },
         {
           "month": "2024-05",
-          "price_manwon": 139250,
-          "count": 10
+          "price_manwon": 139500,
+          "count": 11
         },
         {
           "month": "2024-06",
@@ -2853,8 +2853,8 @@
         },
         {
           "month": "2024-05",
-          "gap_manwon": 81500,
-          "target_price_manwon": 139250,
+          "gap_manwon": 81750,
+          "target_price_manwon": 139500,
           "home_price_manwon": 57750
         },
         {
@@ -3685,14 +3685,14 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 478,
+      "history_count": 479,
       "representative_manwon": 185000,
       "latest": {
         "apt": "성복역롯데캐슬골드타운",
-        "price_manwon": 182000,
+        "price_manwon": 173000,
         "area": 84.9126,
-        "date": "2026-12-05",
-        "floor": 22,
+        "date": "2026-12-12",
+        "floor": 3,
         "direct": false,
         "cancelled": false
       },
@@ -3996,6 +3996,15 @@
       "transactions": [
         {
           "apt": "성복역롯데캐슬골드타운",
+          "price_manwon": 173000,
+          "area": 84.9126,
+          "date": "2026-12-12",
+          "floor": 3,
+          "direct": false,
+          "cancelled": false
+        },
+        {
+          "apt": "성복역롯데캐슬골드타운",
           "price_manwon": 182000,
           "area": 84.9126,
           "date": "2026-12-05",
@@ -4162,15 +4171,6 @@
           "area": 84.9126,
           "date": "2026-08-05",
           "floor": 32,
-          "direct": false,
-          "cancelled": false
-        },
-        {
-          "apt": "성복역롯데캐슬골드타운",
-          "price_manwon": 165000,
-          "area": 84.9126,
-          "date": "2026-07-31",
-          "floor": 27,
           "direct": false,
           "cancelled": false
         }
@@ -13126,30 +13126,30 @@
       "watch_note": "동탄역 시범단지 상위 비교",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 5,
-      "representative_count": 5,
+      "count": 6,
+      "representative_count": 6,
       "representative_months": 8,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "MEDIUM",
-      "representative_signature": "57c3097e6f32a3da",
+      "representative_signature": "be32270407f7065e",
       "representative_latest": {
         "apt": "더샵센트럴시티",
-        "price_manwon": 175000,
-        "area": 84.392,
-        "date": "2026-06-30",
-        "floor": 23,
+        "price_manwon": 191000,
+        "area": 84.796,
+        "date": "2026-12-17",
+        "floor": 9,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 57,
-      "representative_manwon": 160000,
+      "history_count": 58,
+      "representative_manwon": 160500,
       "latest": {
         "apt": "더샵센트럴시티",
-        "price_manwon": 175000,
-        "area": 84.392,
-        "date": "2026-06-30",
-        "floor": 23,
+        "price_manwon": 191000,
+        "area": 84.796,
+        "date": "2026-12-17",
+        "floor": 9,
         "direct": false,
         "cancelled": false
       },
@@ -13268,9 +13268,23 @@
           "month": "2026-06",
           "price_manwon": 161000,
           "count": 3
+        },
+        {
+          "month": "2026-12",
+          "price_manwon": 191000,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "더샵센트럴시티",
+          "price_manwon": 191000,
+          "area": 84.796,
+          "date": "2026-12-17",
+          "floor": 9,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "더샵센트럴시티",
           "price_manwon": 175000,
@@ -13441,20 +13455,11 @@
           "floor": 12,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "더샵센트럴시티",
-          "price_manwon": 139500,
-          "area": 84.392,
-          "date": "2025-10-29",
-          "floor": 7,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 89500,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 500,
+      "gap_manwon": 90000,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -13554,7 +13559,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": 0,
+      "gap_change_manwon": 500,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -26983,15 +26988,15 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 414,
+      "history_count": 415,
       "representative_manwon": 108000,
       "latest": {
         "apt": "기흥역센트럴푸르지오",
-        "price_manwon": 114500,
-        "area": 84.9079,
-        "date": "2026-11-29",
-        "floor": 23,
-        "direct": false,
+        "price_manwon": 71400,
+        "area": 84.7384,
+        "date": "2026-12-22",
+        "floor": 39,
+        "direct": true,
         "cancelled": false
       },
       "monthly_prices": [
@@ -27284,6 +27289,15 @@
       "transactions": [
         {
           "apt": "기흥역센트럴푸르지오",
+          "price_manwon": 71400,
+          "area": 84.7384,
+          "date": "2026-12-22",
+          "floor": 39,
+          "direct": true,
+          "cancelled": false
+        },
+        {
+          "apt": "기흥역센트럴푸르지오",
           "price_manwon": 114500,
           "area": 84.9079,
           "date": "2026-11-29",
@@ -27450,15 +27464,6 @@
           "area": 84.755,
           "date": "2026-08-31",
           "floor": 15,
-          "direct": false,
-          "cancelled": false
-        },
-        {
-          "apt": "기흥역센트럴푸르지오",
-          "price_manwon": 103500,
-          "area": 84.7616,
-          "date": "2026-08-22",
-          "floor": 10,
           "direct": false,
           "cancelled": false
         }
@@ -34862,7 +34867,7 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 123,
+      "history_count": 125,
       "representative_manwon": 132000,
       "latest": {
         "apt": "인덕원 센트럴 자이 1단지",
@@ -34927,7 +34932,7 @@
         {
           "month": "2024-03",
           "price_manwon": 90000,
-          "count": 4
+          "count": 5
         },
         {
           "month": "2024-04",
@@ -34952,7 +34957,7 @@
         {
           "month": "2024-08",
           "price_manwon": 97000,
-          "count": 3
+          "count": 4
         },
         {
           "month": "2024-09",
