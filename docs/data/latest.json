@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:18:27+00:00",
+  "generated_at": "2026-12-31T22:18:30+00:00",
   "months": 6,
   "history_months": 60,
   "reference_id": "home",
@@ -384,8 +384,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 2500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 0,
       "asking_manwon": null,
       "monthly_gaps": [],
@@ -800,7 +800,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -1189,7 +1189,7 @@
           "home_price_manwon": 65000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "LOW",
       "significant_gap_change": false
     },
@@ -1597,8 +1597,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 2000,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 114000,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -1729,7 +1729,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -2297,7 +2297,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -2994,7 +2994,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -3675,7 +3675,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -4377,7 +4377,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -5001,7 +5001,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -5584,7 +5584,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -6014,7 +6014,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -6497,7 +6497,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -6890,7 +6890,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "LOW",
       "significant_gap_change": false
     },
@@ -7371,8 +7371,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": -2250,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 147000,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -7515,9 +7515,9 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -4750,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
-      "significant_gap_change": true
+      "significant_gap_change": false
     },
     {
       "aliases": [
@@ -8194,7 +8194,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -8842,7 +8842,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -9459,7 +9459,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -10015,7 +10015,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -10549,7 +10549,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -10910,7 +10910,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -11436,7 +11436,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -11963,7 +11963,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -12591,7 +12591,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -13202,7 +13202,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -13555,8 +13555,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 14500,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 102000,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -13663,9 +13663,9 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": 12000,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
-      "significant_gap_change": true
+      "significant_gap_change": false
     },
     {
       "aliases": [
@@ -14282,7 +14282,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -14857,7 +14857,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -15378,7 +15378,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -15955,7 +15955,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -16629,7 +16629,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -17203,7 +17203,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -17223,30 +17223,30 @@
       "watch_note": "동천동 준신축 비교",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 8,
-      "representative_count": 8,
+      "count": 9,
+      "representative_count": 9,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
-      "confidence": "MEDIUM",
-      "representative_signature": "c8d990dabf8b6bdc",
+      "confidence": "HIGH",
+      "representative_signature": "a355dd61f0c4a1b2",
       "representative_latest": {
         "apt": "더샵동천이스트포레",
-        "price_manwon": 133500,
+        "price_manwon": 132000,
         "area": 84.9893,
-        "date": "2026-10-20",
-        "floor": 26,
+        "date": "2026-12-12",
+        "floor": 23,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 104,
-      "representative_manwon": 127900,
+      "history_count": 105,
+      "representative_manwon": 132000,
       "latest": {
         "apt": "더샵동천이스트포레",
-        "price_manwon": 133500,
+        "price_manwon": 132000,
         "area": 84.9893,
-        "date": "2026-10-20",
-        "floor": 26,
+        "date": "2026-12-12",
+        "floor": 23,
         "direct": false,
         "cancelled": false
       },
@@ -17455,9 +17455,23 @@
           "month": "2026-10",
           "price_manwon": 135000,
           "count": 3
+        },
+        {
+          "month": "2026-12",
+          "price_manwon": 132000,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "더샵동천이스트포레",
+          "price_manwon": 132000,
+          "area": 84.9893,
+          "date": "2026-12-12",
+          "floor": 23,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "더샵동천이스트포레",
           "price_manwon": 133500,
@@ -17628,20 +17642,11 @@
           "floor": 6,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "더샵동천이스트포레",
-          "price_manwon": 109000,
-          "area": 84.9893,
-          "date": "2026-01-29",
-          "floor": 8,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 54900,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 4100,
+      "gap_manwon": 59000,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -17787,11 +17792,17 @@
           "gap_manwon": 34500,
           "target_price_manwon": 122500,
           "home_price_manwon": 88000
+        },
+        {
+          "month": "2026-12",
+          "gap_manwon": 38500,
+          "target_price_manwon": 132000,
+          "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 4100,
       "gap_confidence": "MEDIUM",
-      "significant_gap_change": false
+      "significant_gap_change": true
     },
     {
       "aliases": [
@@ -18344,7 +18355,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -18775,7 +18786,7 @@
           "home_price_manwon": 65000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -19115,7 +19126,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -19706,7 +19717,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -20191,7 +20202,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -20777,7 +20788,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -21415,7 +21426,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -21954,7 +21965,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -21993,7 +22004,7 @@
         "direct": false,
         "cancelled": false
       },
-      "history_count": 155,
+      "history_count": 156,
       "representative_manwon": 235000,
       "latest": {
         "apt": "시범삼성",
@@ -22227,6 +22238,15 @@
         },
         {
           "apt": "시범한신",
+          "price_manwon": 230000,
+          "area": 84.69,
+          "date": "2026-11-26",
+          "floor": 3,
+          "direct": false,
+          "cancelled": false
+        },
+        {
+          "apt": "시범한신",
           "price_manwon": 238000,
           "area": 84.69,
           "date": "2026-11-21",
@@ -22377,15 +22397,6 @@
           "floor": 10,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "시범한신",
-          "price_manwon": 239500,
-          "area": 84.69,
-          "date": "2026-07-10",
-          "floor": 7,
-          "direct": false,
-          "cancelled": false
         }
       ],
       "price_change_reason": "UNCHANGED",
@@ -22532,7 +22543,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -22983,7 +22994,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -23670,7 +23681,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -24163,8 +24174,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 2650,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 62350,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -24325,7 +24336,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": 150,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -24921,7 +24932,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -24942,30 +24953,30 @@
       "watch_note": "망포 신축 대안",
       "area_tolerance": 1.2,
       "min_floor": 4,
-      "count": 10,
-      "representative_count": 10,
+      "count": 11,
+      "representative_count": 11,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "HIGH",
-      "representative_signature": "6b718392d37df7be",
+      "representative_signature": "1c05e12c451a7cf3",
       "representative_latest": {
         "apt": "영통롯데캐슬엘클래스1단지",
-        "price_manwon": 114000,
-        "area": 84.9882,
-        "date": "2026-12-02",
-        "floor": 6,
+        "price_manwon": 110000,
+        "area": 84.9836,
+        "date": "2026-12-22",
+        "floor": 7,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 74,
-      "representative_manwon": 100500,
+      "history_count": 75,
+      "representative_manwon": 103000,
       "latest": {
         "apt": "영통롯데캐슬엘클래스1단지",
-        "price_manwon": 114000,
-        "area": 84.9882,
-        "date": "2026-12-02",
-        "floor": 6,
+        "price_manwon": 110000,
+        "area": 84.9836,
+        "date": "2026-12-22",
+        "floor": 7,
         "direct": false,
         "cancelled": false
       },
@@ -25112,11 +25123,20 @@
         },
         {
           "month": "2026-12",
-          "price_manwon": 114000,
-          "count": 1
+          "price_manwon": 112000,
+          "count": 2
         }
       ],
       "transactions": [
+        {
+          "apt": "영통롯데캐슬엘클래스1단지",
+          "price_manwon": 110000,
+          "area": 84.9836,
+          "date": "2026-12-22",
+          "floor": 7,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "영통롯데캐슬엘클래스1단지",
           "price_manwon": 114000,
@@ -25287,20 +25307,11 @@
           "floor": 6,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "영통롯데캐슬엘클래스1단지",
-          "price_manwon": 90000,
-          "area": 84.9835,
-          "date": "2026-04-10",
-          "floor": 8,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 27500,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 2500,
+      "gap_manwon": 30000,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -25401,12 +25412,12 @@
         },
         {
           "month": "2026-12",
-          "gap_manwon": 20500,
-          "target_price_manwon": 114000,
+          "gap_manwon": 18500,
+          "target_price_manwon": 112000,
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 2500,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -25843,7 +25854,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -26336,8 +26347,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": -950,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 37950,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -26486,9 +26497,9 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -3450,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
-      "significant_gap_change": true
+      "significant_gap_change": false
     },
     {
       "aliases": [
@@ -27162,7 +27173,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -27858,7 +27869,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -28481,7 +28492,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -29136,7 +29147,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -29551,7 +29562,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -30006,7 +30017,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -30556,7 +30567,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -31068,8 +31079,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 250,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 17500,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -31242,7 +31253,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2250,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -31896,7 +31907,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -32452,7 +32463,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -32834,7 +32845,7 @@
           "home_price_manwon": 65000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -33391,7 +33402,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -33844,7 +33855,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -34432,7 +34443,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -35081,7 +35092,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -35657,7 +35668,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -36221,7 +36232,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -36745,7 +36756,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -37353,7 +37364,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -37918,7 +37929,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -38531,7 +38542,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -39043,7 +39054,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -39569,7 +39580,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -39967,8 +39978,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": -1000,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 67000,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -40099,9 +40110,9 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -3500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
-      "significant_gap_change": true
+      "significant_gap_change": false
     },
     {
       "aliases": [
@@ -40576,7 +40587,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -41039,7 +41050,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -41634,7 +41645,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -41962,7 +41973,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -42294,8 +42305,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 2250,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 153500,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -42366,7 +42377,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -250,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -42705,7 +42716,7 @@
           "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -43179,7 +43190,7 @@
           "home_price_manwon": 64500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "VERY_LOW",
       "significant_gap_change": false
     },
@@ -43584,7 +43595,7 @@
           "home_price_manwon": 66000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "LOW",
       "significant_gap_change": false
     },
@@ -43921,8 +43932,8 @@
           "cancelled": false
         }
       ],
-      "price_change_reason": "NEW_TRANSACTION",
-      "representative_change_manwon": 750,
+      "price_change_reason": "UNCHANGED",
+      "representative_change_manwon": 0,
       "gap_manwon": 120250,
       "asking_manwon": null,
       "monthly_gaps": [
@@ -44005,7 +44016,7 @@
           "home_price_manwon": 65000
         }
       ],
-      "gap_change_manwon": -1750,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -44027,30 +44038,30 @@
       "source_url": "https://hogangnono.com/apt/dF092",
       "watch_note": "신흥역 초역세권·초품아·대단지 신축 핵심 후보",
       "min_floor": 4,
-      "count": 6,
-      "representative_count": 6,
+      "count": 7,
+      "representative_count": 7,
       "representative_months": 6,
       "representative_min_count": 5,
       "representative_max_months": 12,
       "confidence": "MEDIUM",
-      "representative_signature": "a476b7c12e2644ab",
+      "representative_signature": "e79dd5f35225aac4",
       "representative_latest": {
         "apt": "신흥역하늘채랜더스원1단지",
-        "price_manwon": 156000,
+        "price_manwon": 149500,
         "area": 84.99,
-        "date": "2026-11-03",
-        "floor": 9,
+        "date": "2026-12-16",
+        "floor": 19,
         "direct": false,
         "cancelled": false
       },
-      "history_count": 44,
-      "representative_manwon": 148250,
+      "history_count": 45,
+      "representative_manwon": 149000,
       "latest": {
         "apt": "신흥역하늘채랜더스원1단지",
-        "price_manwon": 156000,
+        "price_manwon": 149500,
         "area": 84.99,
-        "date": "2026-11-03",
-        "floor": 9,
+        "date": "2026-12-16",
+        "floor": 19,
         "direct": false,
         "cancelled": false
       },
@@ -44169,9 +44180,23 @@
           "month": "2026-11",
           "price_manwon": 156000,
           "count": 1
+        },
+        {
+          "month": "2026-12",
+          "price_manwon": 149500,
+          "count": 1
         }
       ],
       "transactions": [
+        {
+          "apt": "신흥역하늘채랜더스원1단지",
+          "price_manwon": 149500,
+          "area": 84.99,
+          "date": "2026-12-16",
+          "floor": 19,
+          "direct": false,
+          "cancelled": false
+        },
         {
           "apt": "신흥역하늘채랜더스원1단지",
           "price_manwon": 156000,
@@ -44342,20 +44367,11 @@
           "floor": 5,
           "direct": false,
           "cancelled": false
-        },
-        {
-          "apt": "신흥역하늘채랜더스원1단지",
-          "price_manwon": 106000,
-          "area": 84.99,
-          "date": "2025-08-08",
-          "floor": 2,
-          "direct": false,
-          "cancelled": false
         }
       ],
-      "price_change_reason": "UNCHANGED",
-      "representative_change_manwon": 0,
-      "gap_manwon": 75250,
+      "price_change_reason": "NEW_TRANSACTION",
+      "representative_change_manwon": 750,
+      "gap_manwon": 76000,
       "asking_manwon": null,
       "monthly_gaps": [
         {
@@ -44441,9 +44457,15 @@
           "gap_manwon": 64500,
           "target_price_manwon": 135000,
           "home_price_manwon": 70500
+        },
+        {
+          "month": "2026-12",
+          "gap_manwon": 56000,
+          "target_price_manwon": 149500,
+          "home_price_manwon": 93500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 750,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -44680,7 +44702,7 @@
           "home_price_manwon": 66000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "LOW",
       "significant_gap_change": false
     },
@@ -45299,7 +45321,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -45684,7 +45706,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -46068,7 +46090,7 @@
           "home_price_manwon": 66000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -46567,7 +46589,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -47091,7 +47113,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -47504,7 +47526,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -48392,7 +48414,7 @@
           "home_price_manwon": 88000
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     },
@@ -48847,7 +48869,7 @@
           "home_price_manwon": 70500
         }
       ],
-      "gap_change_manwon": -2500,
+      "gap_change_manwon": 0,
       "gap_confidence": "MEDIUM",
       "significant_gap_change": false
     }
